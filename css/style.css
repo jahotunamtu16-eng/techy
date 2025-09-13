@@ -1,0 +1,105 @@
+/* Blue Techy Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+/* Navigation */
+header {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.logo {
+  font-size: 24px;
+  color: #00bfff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #00bfff;
+}
+.hero p {
+  font-size: 18px;
+}
+.hero-buttons {
+  margin-top: 20px;
+}
+.btn {
+  display: inline-block;
+  background: #00bfff;
+  color: #fff;
+  padding: 10px 20px;
+  margin: 5px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: #009acd;
+}
+
+/* Sections */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  color: #00bfff;
+  margin-bottom: 30px;
+}
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+}
+.card h3 {
+  margin-bottom: 10px;
+  color: #00bfff;
+}
+.card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  margin-top: 30px;
+}
